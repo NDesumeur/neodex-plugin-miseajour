@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.miseajour",
   "repo": "NDesumeur/neodex-plugin-miseajour",
-  "version": "1.3.0",
-  "sha256": "71affdb3591b80ddfa707c3ac092dc65fa5bb84f4920aa46189c4f84a81f6309",
-  "approvedAt": "2026-11-24T15:56:21.118Z",
-  "neobase": ">=4.0.0",
-  "signature": "vMDs3vEH54uwQoECAeBeRMLmvtxaC9LZoP/8twfiyA6jeJHXAieEsvHO829UNpM/TqOyZgCOR5mwNAtKLO7HBA=="
+  "version": "1.4.0",
+  "sha256": "df91378c6b7e5e801b8a6023f1933ae08a63ceb9d01468458c41024313bb19ce",
+  "approvedAt": "2026-12-24T18:59:36.969Z",
+  "neobase": ">=4.6.0",
+  "signature": "bDl2xuybWmA/rnqKthSCqzOGyogrFz6tk9vttyw/7P39P2sd5LTawR8yK5QQ4K0WGj2fDhFuoaQKJcmZdgzqAQ=="
 }
